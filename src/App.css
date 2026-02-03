@@ -1,0 +1,137 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Be Vietnam Pro", sans-serif;
+}
+
+/* Layout chính */
+.app {
+  display: grid;
+  grid-template-columns: 280px 1fr 320px;
+  height: 100vh;
+  background: #f4f7fb;
+}
+
+/* Sidebar */
+.sidebar {
+  background: #ffffff;
+  padding: 20px;
+  border-right: 1px solid #e3e6ee;
+}
+
+.sidebar h2 {
+  margin-bottom: 15px;
+  font-size: 20px;
+  color: #1f2937;
+}
+
+/* Select */
+.ethnic-select {
+  margin-top: 10px;
+}
+
+/* Map */
+.map {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #e0f2fe, #f0f9ff);
+}
+
+.svg-map {
+  width: 90%;
+  max-width: 800px;
+}
+
+/* Province */
+.province {
+  fill: #dbeafe;
+  stroke: #2563eb;
+  stroke-width: 0.4;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.province:hover,
+.province.hover {
+  fill: #93c5fd;
+}
+
+.province.active {
+  fill: #2563eb;
+  stroke: #1e3a8a;
+}
+
+/* Info panel */
+.info {
+  background: #ffffff;
+  padding: 22px;
+  border-left: 1px solid #e3e6ee;
+  overflow-y: auto;
+}
+
+.info h2 {
+  margin-bottom: 10px;
+  font-size: 20px;
+  color: #1f2937;
+}
+
+.info h3 {
+  margin: 10px 0 15px;
+  color: #2563eb;
+}
+
+/* Text */
+.info p {
+  margin-bottom: 8px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #374151;
+}
+
+.info b {
+  color: #111827;
+}
+
+/* Hint */
+.hint {
+  margin-top: 40px;
+  color: #6b7280;
+  text-align: center;
+}
+
+/* Scrollbar đẹp */
+.info::-webkit-scrollbar {
+  width: 6px;
+}
+
+.info::-webkit-scrollbar-thumb {
+  background: #c7d2fe;
+  border-radius: 10px;
+}
+
+/* Responsive */
+@media (max-width: 1000px) {
+  .app {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto 1fr auto;
+  }
+
+  .sidebar,
+  .info {
+    border: none;
+  }
+
+  .map {
+    order: -1;
+  }
+}
+
+.anhdt > div {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+padding-bottom: 5px;
+}
