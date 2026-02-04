@@ -230,7 +230,7 @@ export const ethnicGroups = [
     festival: "Lễ Bỏ mả (Pơ thi)",
     provinces: ["gialai", "kontum", "daklak"],
     images: [
-      "https://dantocmiennui.baotintuc.vn/nguoi-gia-rai-post120156.html",
+      "https://special.nhandan.vn/dt_giarai_fr/assets/ioEVt7fT44/100408_le-cung-ben-nuoc-cua-dong-bao-dan-toc-gia-rai-750x499.jpg",
     ],
   },
 
@@ -245,7 +245,9 @@ export const ethnicGroups = [
     costume: "Váy tấm chàm, hoa văn sặc sỡ",
     festival: "Lễ cúng bến nước, ăn cơm mới",
     provinces: ["daklak", "phuyen", "khanhhoa"],
-    images: ["https://nhandan.vn/dan-toc-e-de-post723907.html"],
+    images: [
+      "https://tse1.mm.bing.net/th/id/OIP.iU9yZfDooot0wpNiYNlxcgHaGH?pid=Api&P=0&h=180",
+    ],
   },
 
   {
@@ -260,7 +262,7 @@ export const ethnicGroups = [
     festival: "Lễ đâm trâu",
     provinces: ["gialai", "kontum", "binhdinh"],
     images: [
-      "https://dantocmiennui.baotintuc.vn/nation/dan-toc-ba-na/139.html",
+      "https://images.baodantoc.vn/uploads/2022/Th%C3%A1ng%206/Ng%C3%A0y_27/To%20Oanh/Ba%20Na/8.jpg",
     ],
   },
 
@@ -275,7 +277,9 @@ export const ethnicGroups = [
     costume: "Áo dài xẻ tà, khăn chàm",
     festival: "Cầu mùa, Tết nhảy",
     provinces: ["tuyenquang", "thainguyen", "bacgiang"],
-    images: ["https://nhandan.vn/dan-toc-san-chay-post723930.html"],
+    images: [
+      "https://tse4.mm.bing.net/th/id/OIP.Czh-mpz8iGJVlfW25vKpEwHaE9?pid=Api&P=0&h=180",
+    ],
   },
 
   {
@@ -290,7 +294,7 @@ export const ethnicGroups = [
     festival: "Katê, Ramưwan",
     provinces: ["ninhthuan", "binhthuan", "angiang"],
     images: [
-      "http://www.cema.gov.vn/gioi-thieu/cong-dong-54-dan-toc/nguoi-cham.htm",
+      "https://tse3.mm.bing.net/th/id/OIP.cfqXo4pPKC7aAKRIqbVcQwHaEx?pid=Api&P=0&h=180",
     ],
   },
 
@@ -305,7 +309,9 @@ export const ethnicGroups = [
     costume: "Váy chàm, áo chui đầu",
     festival: "Lễ ăn trâu",
     provinces: ["kontum", "quangnam"],
-    images: ["https://nhandan.vn/dan-toc-xo-dang-post723896.html"],
+    images: [
+      "https://tse2.mm.bing.net/th/id/OIP.Q8DGVn9z-_7mI1jr-xNHlgHaFE?pid=Api&P=0&h=180",
+    ],
   },
 
   {
@@ -320,7 +326,7 @@ export const ethnicGroups = [
     festival: "Tết, Thanh Minh, Soọng cô",
     provinces: ["thainguyen", "vinhphuc", "tuyenquang"],
     images: [
-      "https://dantocmiennui.baotintuc.vn/tet-cua-nguoi-san-diu-post169951.html",
+      "https://up.yimg.com/ib/th/id/OIP.oAsIBAtHW_LmvTLsphHZQAHaE-?pid=Api&rs=1&c=1&qlt=95&w=158&h=106",
     ],
   },
 
@@ -336,7 +342,7 @@ export const ethnicGroups = [
     festival: "Lễ ăn trâu",
     provinces: ["quangngai", "binhdinh"],
     images: [
-      "https://cand.com.vn/Chuyen-dong-van-hoa/kham-pha-sac-mau-van-hoa-dan-toc-hre-tai-ha-noi-i695381/",
+      "https://img.cand.com.vn/resize/800x800/NewFiles/Images/2023/06/01/3-1685553128356.jpg",
     ],
   },
 
@@ -351,7 +357,9 @@ export const ethnicGroups = [
     costume: "Váy tấm, vòng cườm",
     festival: "Mừng lúa mới",
     provinces: ["lamdong", "binhthuan"],
-    images: ["https://nhandan.vn/dan-toc-co-ho-post723902.html"],
+    images: [
+      "https://img.cand.com.vn/resize/800x800/NewFiles/Images/2023/06/01/3-1685553128356.jpg",
+    ],
   },
 
   {
@@ -904,7 +912,7 @@ export const ethnicGroups = [
     festival: "Cúng bản",
     provinces: ["hagiang"],
     images: [
-      "pu péo",
+      "https://cdn.nhandan.vn/images/1ef398c4e2fb4bf07980a2ded785b3ef7360b89b00bf2c33c2dc0c5a36c5ab8e98cb04306ead4337db177d6f197d35cd5cfacd5ee898d181029010948d9846a0/pubeo5-8547.jpg",
       "https://vanhoavaphattrien.vn/zoom-share/1200x630/uploads/images/2021/11/07/nguoi-pu-peo-bac-me-1636261869.jpg",
     ],
   },
@@ -954,6 +962,6 @@ export const ethnicGroups = [
     images: [
       "https://cdn.nhandan.vn/images/1ef398c4e2fb4bf07980a2ded785b3ef0733e83e918151b39513c127de5899232cf9b854c6e63bc5d25ffa87bed07821/6.jpg",
       "https://i2-vnexpress.vnecdn.net/2019/01/21/dan-toc-1551-1548058833.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=kSkLhdgu8Ff9ltaHBEzGXg",
-    ],  
+    ],
   },
 ];
